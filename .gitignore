@@ -1,0 +1,32 @@
+# JS
+node_modules/
+dist/
+
+# Rust / Tauri
+target/
+src-tauri/target/
+
+# local data
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+logs/
+
+# editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# phase 0 proof app (throwaway)
+proof-app/
