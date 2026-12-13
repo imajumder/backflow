@@ -1,0 +1,10 @@
+node_modules
+dist
+target
+src-tauri/target
+coverage
+pnpm-lock.yaml
+llmgoal.md
+proof-app
+.idea
+apps/desktop/src-tauri/gen
